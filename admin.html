@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Dashboard — E-TOKO</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0F172A">
+  <link rel="manifest" href="./manifest-admin.json">
+  <link rel="icon" href="./img/ikon/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./img/ikon/admin-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="./css/dasar.css?v=1.0.0">
+  <link rel="stylesheet" href="./css/admin.css?v=1.0.0">
+</head>
+<body class="admin">
+  <div id="muat" aria-hidden="true"></div>
+  <div class="cangkang" id="cangkang" hidden>
+    <aside class="samping" id="samping" aria-label="Menu utama">
+      <div class="samping-kepala"><span class="logo-kotak">ET</span><div><b data-nama-toko>E-TOKO</b><small data-peran>Owner / Admin</small></div><button class="btn hantu ikon kecil tutup-samping" data-tutup-samping aria-label="Tutup menu"><svg class="i"><use href="#i-x"/></svg></button></div>
+      <nav class="menu" id="menu"></nav>
+      <div class="samping-kaki">
+        <button class="btn kecil pasang-admin" data-pasang hidden><svg class="i k"><use href="#i-pasang"/></svg>Pasang aplikasi admin</button>
+        <div class="profil" id="profil"></div>
+        <button class="keluar" data-keluar><svg class="i"><use href="#i-keluar"/></svg>Keluar</button>
+      </div>
+    </aside>
+    <div class="tirai" data-tutup-samping></div>
+    <div class="utama">
+      <header class="atas">
+        <button class="btn hantu ikon buka-samping" data-buka-samping aria-label="Buka menu"><svg class="i"><use href="#i-menu"/></svg></button>
+        <h1 id="judul-hal">Dashboard</h1>
+        <div class="atas-kanan">
+          <span class="redup kecil diperbarui" id="diperbarui"></span>
+          <button class="btn hantu ikon" data-segarkan aria-label="Segarkan data" title="Segarkan data"><svg class="i"><use href="#i-segar"/></svg></button>
+          <div class="lonceng-bungkus"><button class="btn hantu ikon" data-lonceng aria-label="Pemberitahuan"><svg class="i"><use href="#i-lonceng"/></svg><i class="titik-merah" hidden></i></button><div class="lonceng-menu kartu" id="lonceng-menu" hidden></div></div>
+        </div>
+      </header>
+      <main id="isi" tabindex="-1"></main>
+    </div>
+  </div>
+  <div id="layar-masuk"></div>
+
+  <script src="./js/config.js?v=1.0.0"></script>
+  <script src="./js/ikon.js?v=1.0.0"></script>
+  <script src="./js/inti.js?v=1.0.0"></script>
+  <script defer src="./js/admin.js?v=1.0.0"></script>
+  <script defer src="./js/admin-katalog.js?v=1.0.0"></script>
+  <script defer src="./js/admin-pesanan.js?v=1.0.0"></script>
+  <script defer src="./js/admin-crm.js?v=1.0.0"></script>
+  <script defer src="./js/admin-laporan.js?v=1.0.0"></script>
+  <script defer src="./js/admin-pengaturan.js?v=1.0.0"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>E-TOKO — Jasa, Fashion, Elektronik, Digital & FnB</title>
+  <meta name="description" content="Belanja jasa, fashion, elektronik, produk digital, dan makanan dalam satu toko. Pesan tanpa daftar akun, cukup nomor WhatsApp.">
+  <meta name="theme-color" content="#4F46E5">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./img/ikon/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./img/ikon/ikon-192.png">
+  <meta property="og:title" content="E-TOKO">
+  <meta property="og:description" content="Jasa, fashion, elektronik, produk digital, dan makanan dalam satu toko.">
+  <meta property="og:image" content="img/bagikan.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="./css/dasar.css?v=1.0.0">
+  <link rel="stylesheet" href="./css/panggung.css?v=1.0.0">
+  <link rel="stylesheet" href="./css/toko.css?v=1.0.0">
+</head>
+<body class="toko">
+  <div id="muat" aria-hidden="true"></div>
+  <a class="sr" href="#isi">Lewati ke konten</a>
+
+  <header class="kepala" data-pg-kepala>
+    <div class="kepala-isi">
+      <a href="#/" class="logo" aria-label="Beranda E-TOKO"><span data-nama-toko>E-TOKO</span></a>
+      <form class="cari kepala-cari" role="search" id="form-cari">
+        <svg class="i" aria-hidden="true"><use href="#i-cari"/></svg>
+        <input class="input" type="search" name="q" id="q-cari" placeholder="Cari produk, jasa, atau kategori…" autocomplete="off" aria-label="Cari produk">
+      </form>
+      <nav class="kepala-aksi">
+        <a href="#/cek" class="tautan-kepala">Cek Pesanan</a>
+        <a href="#/keranjang" class="btn hantu ikon tombol-keranjang" data-pg-tetap aria-label="Keranjang"><svg class="i" aria-hidden="true"><use href="#i-keranjang"/></svg><b class="jml-keranjang" hidden>0</b></a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Panggung 3D (skill landing-panggung-3d). Tampil hanya di beranda. -->
+  <section class="panggung" id="panggung" data-fase="0" data-mesin="js/panggung3d.js?v=1.0.0" data-gambar="img/3d/" aria-label="Pilih kategori di panggung">
+    <div class="pg-layar">
+      <div class="pg-latar" aria-hidden="true"><div class="pg-sapuan"></div></div>
+      <div class="pg-nama" aria-hidden="true"></div>
+      <img class="pg-foto" alt="" width="1400" height="640">
+      <canvas></canvas>
+      <div class="pg-atas" data-f="0">
+        <div><p class="pg-fakta">Pesan tanpa daftar akun</p><h1>Belanja jasa, fashion, elektronik, produk digital, dan makanan dalam satu toko</h1></div>
+        <p class="pg-teks" data-tagline>Bayar otomatis atau transfer manual. Status pesanan dan invoice dikirim lewat WhatsApp dan email.</p>
+      </div>
+      <div class="pg-bawah" data-f="0">
+        <div class="pg-harga" hidden aria-live="polite"></div>
+        <div class="pg-putar">
+          <button type="button" class="pg-btn pg-ikon" data-putar="-1" aria-label="Sebelumnya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+          <div class="pg-pilihan" role="tablist" aria-label="Kategori di panggung"></div>
+          <button type="button" class="pg-btn pg-ikon" data-putar="1" aria-label="Berikutnya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+        </div>
+        <div class="pg-aksi"><a class="pg-btn pg-utama" href="#katalog" data-ke-katalog>Belanja Sekarang</a><button type="button" class="pg-btn" data-buka>Lihat Isinya</button></div>
+      </div>
+      <div class="pg-cerita" id="panggung-isi" data-f="1"><p class="pg-kalimat"></p><p class="pg-catatan">Ilustrasi. Isi pesanan mengikuti deskripsi setiap produk.</p></div>
+      <img class="pg-foto-isi" alt="" width="1500" height="950" loading="lazy">
+      <svg class="pg-garis" aria-hidden="true"></svg><ul class="pg-label"></ul>
+      <div class="pg-panel" data-f="2"></div>
+    </div>
+  </section>
+
+  <main id="isi" tabindex="-1"></main>
+
+  <footer class="kaki">
+    <div class="kaki-isi">
+      <div><a href="#/" class="logo"><span data-nama-toko>E-TOKO</span></a><p class="redup kecil" data-alamat-toko></p><p class="redup kecil">© <span data-tahun></span> <span data-nama-toko>E-TOKO</span>. Seluruh hak cipta dilindungi.</p></div>
+      <nav class="kaki-tautan"><a href="#" data-wa-toko target="_blank" rel="noopener">Hubungi WhatsApp</a><a href="#/cek">Cek Pesanan</a><a href="#katalog" data-ke-katalog>Katalog</a><a href="./admin.html">Masuk Admin</a><button class="btn kedua kecil" data-pasang hidden><svg class="i k" aria-hidden="true"><use href="#i-pasang"/></svg>Pasang Aplikasi</button></nav>
+    </div>
+  </footer>
+
+  <nav class="nav-bawah" aria-label="Navigasi utama">
+    <a href="#/" data-nav=""><svg class="i" aria-hidden="true"><use href="#i-rumah"/></svg>Beranda</a>
+    <a href="#katalog" data-ke-katalog data-nav="katalog"><svg class="i" aria-hidden="true"><use href="#i-grid"/></svg>Kategori</a>
+    <a href="#/keranjang" data-nav="keranjang"><svg class="i" aria-hidden="true"><use href="#i-keranjang"/></svg>Keranjang<b class="jml-keranjang" hidden>0</b></a>
+    <a href="#/cek" data-nav="cek"><svg class="i" aria-hidden="true"><use href="#i-struk"/></svg>Pesanan</a>
+  </nav>
+
+  <script src="./js/config.js?v=1.0.0"></script>
+  <script src="./js/ikon.js?v=1.0.0"></script>
+  <script src="./js/inti.js?v=1.0.0"></script>
+  <script defer src="./js/isi-panggung.js?v=1.0.0"></script>
+  <script defer src="./js/panggung.js?v=1.0.0"></script>
+  <script defer src="./js/toko.js?v=1.0.0"></script>
+</body>
+</html>

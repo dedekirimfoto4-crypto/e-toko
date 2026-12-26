@@ -1,0 +1,22 @@
+{
+  "name": "E-TOKO — Belanja Jasa, Fashion, Elektronik, Digital & FnB",
+  "short_name": "E-TOKO",
+  "description": "Etalase E-TOKO: pesan tanpa daftar akun, bayar otomatis atau transfer, lacak pesanan lewat WhatsApp.",
+  "start_url": "./index.html#/",
+  "scope": "./",
+  "id": "./index.html",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#4F46E5",
+  "orientation": "portrait-primary",
+  "lang": "id",
+  "icons": [
+    { "src": "./img/ikon/ikon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./img/ikon/ikon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "./img/ikon/ikon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Cek Pesanan", "url": "./index.html#/cek", "icons": [{ "src": "./img/ikon/ikon-192.png", "sizes": "192x192" }] },
+    { "name": "Keranjang", "url": "./index.html#/keranjang", "icons": [{ "src": "./img/ikon/ikon-192.png", "sizes": "192x192" }] }
+  ]
+}

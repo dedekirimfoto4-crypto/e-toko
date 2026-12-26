@@ -1,0 +1,16 @@
+{
+  "name": "E-TOKO Admin",
+  "short_name": "E-TOKO Admin",
+  "description": "Dashboard pengelolaan toko E-TOKO.",
+  "start_url": "./admin.html#/dashboard",
+  "scope": "./",
+  "id": "./admin.html",
+  "display": "standalone",
+  "background_color": "#0F172A",
+  "theme_color": "#0F172A",
+  "lang": "id",
+  "icons": [
+    { "src": "./img/ikon/admin-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./img/ikon/admin-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
